@@ -47,6 +47,7 @@ apps:
       - login-session-observe
       - network
       - network-bind
+      - network-status
       - password-manager-service
       - removable-media
 
